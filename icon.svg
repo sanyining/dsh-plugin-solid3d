@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Solid 3D modelling">
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8cdb4"/>
+      <stop offset="1" stop-color="#a89a7e"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b7f66"/>
+      <stop offset="1" stop-color="#5d5344"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f6553"/>
+      <stop offset="1" stop-color="#463f33"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#2b2b2b" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M32 6 56 18 32 30 8 18Z" fill="url(#top)"/>
+    <path d="M8 18 32 30 32 58 8 46Z" fill="url(#left)"/>
+    <path d="M56 18 56 46 32 58 32 30Z" fill="url(#right)"/>
+  </g>
+  <g fill="none" stroke="#f3ead6" stroke-width="2" stroke-linecap="round" opacity="0.9">
+    <path d="M18 26 18 38"/>
+    <path d="M18 32 26 36"/>
+  </g>
+</svg>

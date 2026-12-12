@@ -1,0 +1,38 @@
+{
+  "name": "dsh-plugin-solid3d",
+  "version": "0.1.0",
+  "description": "Watertight solid 3D modelling for DeepSeek Harness: real thickness, manifold checks, relief displacement, multi-view previews.",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "kit.py",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "3d",
+    "mesh",
+    "modelling",
+    "displacement"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

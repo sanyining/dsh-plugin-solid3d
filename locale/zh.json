@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "实体建模",
+    "description": "在本机生成闭合实体的 3D 模型：真实厚度、流形校验、按参考图做浮雕置换，导出 OBJ / STL / GLB 并附多视角预览。",
+    "detail": "docs/DETAIL.md"
+  }
+}

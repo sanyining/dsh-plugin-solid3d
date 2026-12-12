@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Solid 3D modelling",
+    "description": "Builds watertight solid models locally: real thickness, closed-manifold checks, relief displacement from a reference image, and OBJ / STL / GLB export with preview renders.",
+    "detail": "docs/DETAIL.md"
+  }
+}
