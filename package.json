@@ -18,7 +18,8 @@
     "docs",
     "icon.svg",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "examples"
   ],
   "keywords": [
     "dsh-plugin",
